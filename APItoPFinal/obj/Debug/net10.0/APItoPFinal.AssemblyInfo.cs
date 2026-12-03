@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("APItoPFinal")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6e6332b5920ed8457fb812e8540809269bba3145")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+53f6d333cac6e7419c82cc25fb677478aa5aba1f")]
 [assembly: System.Reflection.AssemblyProductAttribute("APItoPFinal")]
 [assembly: System.Reflection.AssemblyTitleAttribute("APItoPFinal")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
